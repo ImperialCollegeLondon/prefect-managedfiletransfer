@@ -1290,15 +1290,15 @@ wheels = [
 
 [[package]]
 name = "jinja2-humanize-extension"
-version = "0.4.0"
+version = "0.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "humanize" },
     { name = "jinja2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/74/77/0bba383819dd4e67566487c11c49479ced87e77c3285d8e7f7a3401cf882/jinja2_humanize_extension-0.4.0.tar.gz", hash = "sha256:e7d69b1c20f32815bbec722330ee8af14b1287bb1c2b0afa590dbf031cadeaa0", size = 4746, upload-time = "2023-09-01T12:52:42.781Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/2d/0a3d60a8ecb88bc712206a45ffb69cf05c087e92101cb1692efee0345a32/jinja2_humanize_extension-0.4.1.tar.gz", hash = "sha256:241c191ac8087d3c187042dd471c3ecefb40aaed99318c4070f9b57ddefbc022", size = 5219, upload-time = "2026-11-25T08:39:00.217Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/26/b4/08c9d297edd5e1182506edecccbb88a92e1122a057953068cadac420ca5d/jinja2_humanize_extension-0.4.0-py3-none-any.whl", hash = "sha256:b6326e2da0f7d425338bebf58848e830421defbce785f12ae812e65128518156", size = 4769, upload-time = "2023-09-01T12:52:41.098Z" },
+    { url = "https://files.pythonhosted.org/packages/de/48/68b2c0f3c349040fca7afc3d87bfce19e6f782afd40b4f99c80736de55fb/jinja2_humanize_extension-0.4.1-py3-none-any.whl", hash = "sha256:3bb7bd9869626028183ac086e4bf38b5709d99b01997c204f3bad101aa226d95", size = 4869, upload-time = "2026-11-25T08:38:59.534Z" },
 ]
 
 [[package]]
