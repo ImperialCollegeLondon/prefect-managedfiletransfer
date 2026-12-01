@@ -2199,7 +2199,7 @@ wheels = [
 
 [[package]]
 name = "prefect"
-version = "3.9.4"
+version = "3.9.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiosqlite" },
@@ -2260,9 +2260,9 @@ dependencies = [
     { name = "websockets" },
     { name = "whenever" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/73/33b218da3918f99ab08e315b6c73ee8ab374f6836e5777a5e13cff7bfb93/prefect-3.9.4.tar.gz", hash = "sha256:ae41fa8549eab8b38640fe32a25ad739b33a018fced26d3461e836cd53872437", size = 6362902, upload-time = "2026-11-19T19:02:37.373Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7c/67/2dfceae804a061778ef24030d3aeeee171632194de0a07c14e453ce9e0a6/prefect-3.9.5.tar.gz", hash = "sha256:410fe6a4c9500546daf2f747796849951a965dbb931a1e08626cd725ffa0d5ab", size = 6384359, upload-time = "2026-11-24T21:48:55.456Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8c/cd/d68bf62a3e622738fe45181d7b42d59a095e4fc5ae7fa37117c0882b4e95/prefect-3.9.4-py3-none-any.whl", hash = "sha256:ab1a711205f5b6fadf0fca0c8b2ab5c0dbc0c1fb1191bf532ba65432f9d5d7e8", size = 7012655, upload-time = "2026-11-19T19:02:34.791Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/92/089760a62f8b9ed59d2b44027abb0e25d9dbfdea79cebf85b2f7525c7e6f/prefect-3.9.5-py3-none-any.whl", hash = "sha256:0d37e981d1ab86940691840990cc68c3bd067b0da83f8c181d3545075d3c901f", size = 7037088, upload-time = "2026-11-24T21:48:52.631Z" },
 ]
 
 [[package]]
